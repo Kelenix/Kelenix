@@ -18,7 +18,7 @@
 ## Autres projets
 
 - **Mobile** : [Journal de Langue](https://github.com/Kelenix/Journal-de-Langue), [Histoires du Soir](https://github.com/Kelenix/Histoires-du-Soir), [Flirt Coach](https://github.com/Kelenix/Flirt-Coach)
-- **Web** : [Tchopi Web](https://github.com/Kelenix/tchopi-web), [Kelenix Projets](https://github.com/Kelenix/Kelenix-projets), [TalentHub](https://github.com/Kelenix/TalentHub), [Quiz Live](https://github.com/Kelenix/quiz-live), [Le Choc des Totems](https://github.com/Kelenix/le-choc-des-totems)
+- **Web** : [Tchopi Web](https://github.com/Kelenix/tchopi-web), [Kelenix Projets](https://github.com/Kelenix/Kelenix-projets), [Quiz Live](https://github.com/Kelenix/quiz-live)
 - **Outils** : [Studio de publication](https://github.com/Kelenix/social_publish), [Kit de skills Claude Code](https://github.com/Kelenix/claude-skills), [Moov Up](https://github.com/Kelenix/Moov-Up)
 
 ## Technologies
