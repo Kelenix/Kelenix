@@ -4,6 +4,8 @@
 
 📍 Ancône, Italie · 🗣️ Français, italien · 💼 Ouvert aux missions à distance
 
+**[Portfolio](https://lionel-dev.site)** · **[LinkedIn](https://www.linkedin.com/in/lioneldjouaka/)** · **[X](https://x.com/kelenix_tech)** · **[Kelenix](https://kelenix.com)**
+
 ## Produits en ligne
 
 Présentation complète et captures : **[Kelenix/produits](https://github.com/Kelenix/produits)**
@@ -35,4 +37,4 @@ Présentation complète et captures : **[Kelenix/produits](https://github.com/Ke
 
 🧑‍💻 Portfolio : [lionel-dev.site](https://lionel-dev.site) · 🌐 Entreprise : [kelenix.com](https://kelenix.com)
 
-✉️ [lionelkelenix@gmail.com](mailto:lionelkelenix@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/lioneldjouaka/) · ▶️ [YouTube](https://www.youtube.com/@kelefacklionel)
+✉️ [lionelkelenix@gmail.com](mailto:lionelkelenix@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/lioneldjouaka/) · 𝕏 [@kelenix_tech](https://x.com/kelenix_tech) · ▶️ [YouTube](https://www.youtube.com/@kelefacklionel)
