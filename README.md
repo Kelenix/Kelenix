@@ -4,22 +4,24 @@
 
 📍 Ancône, Italie · 🗣️ Français, italien · 💼 Ouvert aux missions à distance
 
-## Projets phares
+## Produits en ligne
 
-| Projet | Description | Technologies |
+Présentation complète et captures : **[Kelenix/produits](https://github.com/Kelenix/produits)**
+
+| Produit | Description | Site |
 |---|---|---|
-| [**SaasClair**](https://github.com/Kelenix/SaasClair) | Comprendre d'où viennent les clients d'un SaaS et qui risque de partir | Next.js, TypeScript, Supabase |
-| [**Tchopi**](https://github.com/Kelenix/tchopi) | Livraison de repas et de colis à Abidjan | Flutter, Supabase |
-| [**Mon CV en 30 Secondes**](https://github.com/Kelenix/Mon-CV-en-30-Secondes) | CV professionnel créé avec l'IA, en 5 langues | Next.js, TypeScript, Supabase |
-| [**Keyzavia**](https://github.com/Kelenix/Keyzavia) | Clavier Android personnalisable et son back-office | Flutter, Kotlin, Supabase |
-| [**Foliorive**](https://github.com/Kelenix/Foliorive) | Boutique d'ebooks avec paiement Stripe | Next.js, Supabase, Docker |
-| [**ScoolFree**](https://github.com/Kelenix/ScoolFree) | Apprendre les métiers de l'informatique en jouant | Flutter, Supabase |
+| [**SaasClair**](https://github.com/Kelenix/produits/blob/main/saasclair.md) | Comprendre d'où viennent les clients d'un SaaS et qui risque de partir | [saasclair.com](https://saasclair.com) |
+| [**Mon CV en 30 Secondes**](https://github.com/Kelenix/produits/blob/main/mon-cv-en-30-secondes.md) | CV professionnel créé avec l'IA, en 5 langues | [cv30secondes.com](https://cv30secondes.com/fr) |
+| [**Foliorive**](https://github.com/Kelenix/produits/blob/main/foliorive.md) | Boutique d'ebooks avec paiement Stripe | [foliorive.com](https://foliorive.com) |
+| [**Tchopi**](https://github.com/Kelenix/tchopi) | Livraison de repas et de colis à Abidjan | [tchopi.com](https://tchopi.com) |
+| [**ScoolFree**](https://github.com/Kelenix/ScoolFree) | Apprendre les métiers de l'informatique en jouant | [Google Play](https://play.google.com/store/apps/details?id=com.scoolfree.scoolfree) |
+| [**Keyzavia**](https://github.com/Kelenix/produits/blob/main/keyzavia.md) | Clavier Android personnalisable | Bientôt sur Google Play |
 
 ## Autres projets
 
 - **Mobile** : [Journal de Langue](https://github.com/Kelenix/Journal-de-Langue), [Histoires du Soir](https://github.com/Kelenix/Histoires-du-Soir), [Flirt Coach](https://github.com/Kelenix/Flirt-Coach)
 - **Web** : [Tchopi Web](https://github.com/Kelenix/tchopi-web), [Kelenix Projets](https://github.com/Kelenix/Kelenix-projets), [Quiz Live](https://github.com/Kelenix/quiz-live)
-- **Outils** : [Studio de publication](https://github.com/Kelenix/social_publish), [Kit de skills Claude Code](https://github.com/Kelenix/claude-skills), [Moov Up](https://github.com/Kelenix/Moov-Up)
+- **Outils** : [Studio de publication](https://github.com/Kelenix/social_publish), [Kit de skills Claude Code](https://github.com/Kelenix/claude-skills)
 
 ## Technologies
 
@@ -31,4 +33,6 @@
 
 ## Contact
 
-🌐 [kelenix.com](https://kelenix.com) · ✉️ [lionelkelenix@gmail.com](mailto:lionelkelenix@gmail.com) · ▶️ [YouTube](https://www.youtube.com/@kelefacklionel)
+🧑‍💻 Portfolio : [lionel-dev.site](https://lionel-dev.site) · 🌐 Entreprise : [kelenix.com](https://kelenix.com)
+
+✉️ [lionelkelenix@gmail.com](mailto:lionelkelenix@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/lioneldjouaka/) · ▶️ [YouTube](https://www.youtube.com/@kelefacklionel)
